@@ -1,10 +1,4 @@
-//
-//  ContentView.swift
-//  SwiftUICalculator
-//
-//  Created by Nguyễn Văn Thuận on 6/12/25.
-//  Updated by ChatGPT assistant on 2025-12-06.
-//
+
 
 import SwiftUI
 
@@ -57,7 +51,7 @@ struct ContentView: View {
                     ForEach(row, id: \.self) { cell in
                         Button(action: { buttonPressed(cell: cell) }) {
                             Text(cell)
-                                .frame(maxWidth: .infinity, maxHeight: 80)
+                                .frame(maxWidth: .infinity, maxHeight: 116)
                                 .font(.system(size: 28, weight: .bold))
                                 .foregroundColor(buttonColor(cell))
                                 .background(Color.black)
